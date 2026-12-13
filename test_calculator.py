@@ -1,5 +1,5 @@
 import unittest
-from calculator import addition, subtraction
+from calculator import addition, subtraction, multiplication
 
 class TestCalculator(unittest.TestCase):
     def test_adds_two_numbers(self):
@@ -7,3 +7,6 @@ class TestCalculator(unittest.TestCase):
 
     def test_subtracts_two_numbers(self):
         self.assertEqual(subtraction(2,3),-1)
+
+    def test_multiplys_two_numbers(self):
+        self.assertEqual(multiplication(2,3),6)
